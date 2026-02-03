@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+</head>
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio ของฉัน</title>
+</head>
+<body>
+    <h1>ชื่อ: สุดธิดา สุดใจ</h1>
+
+    <h2>การศึกษา</h2>
+    <p>กำลังศึกษาชั้นปวส.1 วิทยาลัยเทคนิคอุดรธานี</p>
+
+    <h2>ทักษะ</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git</li>
+    </ul>
+
+    <h2>ความสามารถพิเศษ</h2>
+    <p>เล่นเกม ทำอาหาร</p>
+
+    <h2>ติดต่อ</h2>
+    <p>Email: 68319010037@udontech.ac.th</p>
+</body>
+</html>
